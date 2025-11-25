@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Unique Resume Builder</title>
+  <link rel="stylesheet" href="style.css" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" />
+</head>
+<body>
+  <div class="container">
+    <div class="header-controls">
+      <div class="theme-toggle">
+        <button id="theme-btn"><i class="fas fa-moon"></i> Dark Mode</button>
+      </div>
+      <div class="template-selector">
+        <label for="template-select">Choose Template:</label>
+        <select id="template-select">
+          <option value="modern">Modern</option>
+          <option value="classic">Classic</option>
+          <option value="minimal">Minimal</option>
+        </select>
+      </div>
+    </div>
+    <h1><i class="fas fa-file-alt"></i> Trendy Resume Builder</h1>
+    <form id="resume-form">
+      <div class="form-group">
+        <label for="name"><i class="fas fa-user"></i> Full Name</label>
+        <input type="text" id="name" placeholder="Enter your full name" required />
+      </div>
+      <div class="form-group">
+        <label for="email"><i class="fas fa-envelope"></i> Email</label>
+        <input type="email" id="email" placeholder="Enter your email" required />
+      </div>
+      <div class="form-group">
+        <label for="phone"><i class="fas fa-phone"></i> Phone</label>
+        <input type="tel" id="phone" placeholder="Enter your phone number" />
+      </div>
+      <div class="form-group">
+        <label for="summary"><i class="fas fa-align-left"></i> Professional Summary</label>
+        <textarea id="summary" placeholder="Write a brief summary about yourself"></textarea>
+      </div>
+      <div class="form-group">
+        <label for="skills"><i class="fas fa-tools"></i> Skills</label>
+        <input type="text" id="skills" placeholder="Skills (comma separated)" />
+      </div>
+      <div class="form-group">
+        <label for="experience"><i class="fas fa-briefcase"></i> Work Experience</label>
+        <textarea id="experience" placeholder="Describe your work experience"></textarea>
+      </div>
+      <div class="form-group">
+        <label for="education"><i class="fas fa-graduation-cap"></i> Education</label>
+        <textarea id="education" placeholder="Describe your education"></textarea>
+      </div>
+      <div class="form-group">
+        <label for="projects"><i class="fas fa-project-diagram"></i> Projects</label>
+        <textarea id="projects" placeholder="Describe your projects"></textarea>
+      </div>
+      <button type="submit"><i class="fas fa-magic"></i> Generate Unique Resume</button>
+    </form>
+
+    <div id="resume-output" class="resume">
+      <!-- Unique Resume will be generated here -->
+    </div>
+  </div>
+  <script src="script.js"></script>
+</body>
+</html>
+
+
+
